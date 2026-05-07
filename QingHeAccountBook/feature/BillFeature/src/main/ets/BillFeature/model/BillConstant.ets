@@ -1,0 +1,1 @@
+export const BillDialog: string = 'Bill: '

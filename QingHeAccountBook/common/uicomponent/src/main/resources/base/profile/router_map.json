@@ -1,0 +1,14 @@
+{
+  "routerMap": [
+    {
+      "name": "BillManagement",
+      "pageSourceFile": "src/main/ets/BillManagement.ets",
+      "buildFunction": "BillManagementBuilder"
+    },
+    {
+      "name": "OperationLog",
+      "pageSourceFile": "src/main/ets/OperationLog.ets",
+      "buildFunction": "OperationLogBuilder"
+    }
+  ]
+}
